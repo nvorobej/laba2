@@ -1,0 +1,4 @@
+admin|admin123|admin
+user|user123|user
+Анастасия|123|user
+Андрей|123|admin
